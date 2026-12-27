@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Bauhaus 93';
+  src: url('./assets/fonts/BAUHS93.TTF') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swapp;
+}
+
+@theme {
+  --font-bauhaus: 'Bauhaus 93', sans-serif;
+}
+
+@font-face {
+  font-family: 'SimSunExtG';
+  src: url('./assets/fonts/SimsunExtG.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swapp;
+}
+
+@theme {
+  --font-simsung: 'SimSunExtG', sans-serif;
+}
+
+@font-face {
+  font-family: 'SimSunB';
+  src: url('./assets/fonts/SIMSUNB.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swapp;
+}
+
+@theme {
+  --font-simsunb: 'SimSunB', sans-serif;
+}
+
+@font-face {
+  font-family: 'BernardMTCondensed';
+  src: url('./assets/fonts/BERNHC.TTF') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swapp;
+}
+
+@theme {
+  --font-bernard: 'BernardMTCondensed', sans-serif;
+}
