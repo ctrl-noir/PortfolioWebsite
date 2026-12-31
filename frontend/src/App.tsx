@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import './App.css'
+import TechStack from './components/TechStack'
 
 function App() {
 
@@ -37,6 +38,9 @@ function App() {
           With a year of professional experience, I have developed and contributed to scalable software systems, building robust backend architectures and intuitive, high-quality user interfaces that align with business requirements. 
           I reside in <b className="font-bernard font-medium text-orange-400">Johannesburg,</b> <b className="font-bernard font-medium text-red-600">South Africa</b> I bring a strong understanding of software development principles, problem-solving, and writing clean, maintainable code, with a focus on delivering efficient and reliable solutions. 
         </div>
+      </section>
+      <section>
+        <TechStack />
       </section>
     </div>
   )
