@@ -1,4 +1,5 @@
 import './App.css'
+import Projects from './components/Projects'
 import TechStack from './components/TechStack'
 
 function App() {
@@ -40,6 +41,9 @@ function App() {
       </section>
       <section>
         <TechStack />
+      </section>
+      <section className="mt-150">
+        <Projects />
       </section>
     </div>
   )
