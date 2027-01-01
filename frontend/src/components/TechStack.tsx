@@ -4,11 +4,11 @@ import TechStackFolder from "./TechStackFolder";
 
     return (
         <>
-            <div className="mt-20 items-center ">
-                <h1 className="ml-40 font-simsung blur-xs font-medium tracking-tighter text-[330px]">
+            <div className="2xl:mt-20 items-center ">
+                <h1 className="2xl:ml-40 ml-30 font-simsung blur-xs font-medium tracking-tighter text-[270px] 2xl:text-[330px]">
                     TECH-STACK
                 </h1>
-                <div className="ml-35 absolute top-175">
+                <div className="ml-26 2xl:ml-35 absolute 2xl:top-175 top-145">
                     <TechStackFolder />
                 </div>
             </div>
